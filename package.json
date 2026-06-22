@@ -1,0 +1,53 @@
+{
+  "name": "tapflow",
+  "version": "0.0.0",
+  "description": "Runner observable de pruebas mobile: ver el flujo de tu app en vivo (mirror + dashboard) mientras corre la prueba. Android-first sobre Linux.",
+  "type": "module",
+  "bin": {
+    "tapflow": "./dist/index.js",
+    "tf": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": "^20.19.0 || ^22.12.0 || >=24.0.0",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "tf": "node ./dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "commander": "^13.0.0",
+    "execa": "^9.5.0",
+    "pino": "^9.6.0",
+    "pino-pretty": "^13.0.0",
+    "webdriverio": "^9.29.0",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  },
+  "keywords": [
+    "appium",
+    "webdriverio",
+    "android",
+    "mobile-testing",
+    "scrcpy",
+    "observability",
+    "test-runner",
+    "cli"
+  ],
+  "license": "MIT"
+}
