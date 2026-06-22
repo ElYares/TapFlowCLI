@@ -40,7 +40,13 @@ Ambas se alimentan del mismo **event bus** interno (ver [Arquitectura](docs/01-a
 - **Apps objetivo: React Native + Flutter + Nativo.** Enfoque agnóstico basado en identificadores estables de accesibilidad; no nos casamos con ningún framework de app.
 - **Observabilidad en vivo es la prioridad #1.**
 
-> **Nota:** este repositorio contiene por ahora la **documentación de diseño**. El código se implementará siguiendo estos documentos.
+> **Estado de implementación (en curso).** El código ya arrancó siguiendo estos documentos. Resumen rápido:
+> - ✅ **Andamiaje** — CLI `tapflow`/`tf` (commander), build tsup, tests vitest, `engines` de Node/npm.
+> - ✅ **Entorno** — `tf init`, `tf doctor`, `tf devices` funcionales; config `tapflow.config.yaml` validada con zod (herencia de profiles); event bus tipado; logger pino.
+> - ✅ **Motor (headless)** — `tf run --headless`: intérprete de specs YAML sobre WebdriverIO + Appium 3/UiAutomator2, resolución de selectores por plataforma, reportes JSON propio + JUnit, captura de `adb logcat`, carpeta de corrida por artefactos.
+> - ⏳ **Observabilidad** — `tf mirror`/`tf watch` y `tf run --watch` (live mirror + dashboard) en construcción.
+>
+> Detalle, mapeo a docs y cómo correrlo: [Estado de implementación](docs/11-estado-implementacion.md).
 
 ## Feature estrella: dashboard + espejo en vivo
 
@@ -169,6 +175,7 @@ Detalle completo en [Roadmap MVP](docs/08-roadmap-mvp.md) e [CI/CD e iOS](docs/0
 | [docs/08-roadmap-mvp.md](docs/08-roadmap-mvp.md) | Roadmap por MVPs y criterios de avance |
 | [docs/09-ci-cd-e-ios.md](docs/09-ci-cd-e-ios.md) | Estrategia de CI/CD y ejecución de iOS en cloud/device farm |
 | [docs/10-config-referencia.md](docs/10-config-referencia.md) | Referencia completa de `tapflow.config.yaml` y variables `TAPFLOW_` |
+| [docs/11-estado-implementacion.md](docs/11-estado-implementacion.md) | Estado vivo de la implementación: qué módulos existen, mapeo a docs y cómo correrlo |
 
 ---
 

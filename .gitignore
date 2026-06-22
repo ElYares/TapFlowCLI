@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+reports/
+.DS_Store
+.env
+.env.*
+!.env.example
+.e2e-taskly/
